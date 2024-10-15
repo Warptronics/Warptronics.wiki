@@ -1,2 +1,2 @@
 "Wend the Apollonian realms..." 
-Design By 🍄Warp. Copyright © 2024.
+Design By 🔫Warp. Copyright © 2024.
